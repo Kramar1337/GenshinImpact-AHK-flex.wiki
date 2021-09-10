@@ -1,132 +1,132 @@
 # Genshi AHK Flex v4.4
 
-AHK скрипт для Genshin Impact
+AHK script for Genshin Impact
 
 ![hippo](https://media.giphy.com/media/xArjRR54nHdxJn8EG8/giphy.gif)
 
-__Что по функционалу:__
+__What is functional: __
 
-- Рыбал'очка
-- Бинд на интерактивную карту
-- Оверлей с разной инфой
-- Автоходьба
-- Фастлут
-- Скип диалогов
-- Плавание
-- Баннихоп
-- Отключатель CGI кастсцен
-- Макросы для лучников + драгонстрайки
+- Fishing
+- Bind to an interactive map
+- Overlay with different info
+- Auto walking
+- Fastloot
+- Dialogue skip
+- Swimming
+- Bunnyhop
+- CGI castscene switch
+- Macros for archers + dragon strikes
 
-__Возможности:__
+__Possibilities:__
 
-- GUI c настройками
+- GUI with settings
 - ReShade
-- Работа с реестром
-- Автоматическая игра на "Лире ветров" (все сложно... но проще чем у других)
-- Выбор режима имитации ввода SendInput, SendPlay, WinApi (по стандарту стоит SendInput)
-- Ручной сброс настроек если скрипт не запускается "data\default.ahk"
-- Вкладка безопасность: Name changer, Hash changer, WindowNameChanger, Random 15-40ms (NoMacro)
+- Working with the registry
+- Automatic play on the "Lear of the Winds" (everything is difficult ... but easier than others)
+- Selecting the input simulation mode SendInput, SendPlay, WinApi (the standard is SendInput)
+- Manual reset if the script does not run "data \ default.ahk"
+- Security tab: Name changer, Hash changer, WindowNameChanger, Random 15-40ms (NoMacro)
 
-__Требования к правильной работе скрипта:__
+__Requirements for the correct operation of the script: __
 
-- 60 FPS в игре
-- Правильная установка Autohotkey
-- Запуск от имени Администратора
+- 60 FPS in the game
+- Correct installation of Autohotkey
+- Run as Administrator
 
-:memo:__Показания к применению:__:memo:
+:memo:__Indications for use:__:memo:
 
-1. Скачать и установить [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
+1. Download and install [Autohotkey.com](https://www.autohotkey.com/download/ahk-install.exe)
 
   "Custom installation" => "Unicode 64" => All checkboxes => "Install"
 ![hippo](https://media.giphy.com/media/LerrohpjasApOHH9G1/giphy.gif)
 
-2. Скачать репозиторий (Code > [Download Zip👌](https://github.com/Kramar1337/GenshinImpact-AHK-flex/archive/main.zip))
+2. Download repository (Code > [Download Zip👌](https://github.com/Kramar1337/GenshinImpact-AHK-flex/archive/main.zip))
 
-3. Запустить "Genshi AHK Flex.ahk"
+3. Run "Genshi AHK Flex.ahk"
 
-🎵 __Как подрубить лиру ветров:__ 🎵
+🎵 __How to cut the lyre of the winds:__ 🎵
 
-1. Скачиваем и устанавливаем [Python](https://www.python.org/downloads/) 🐍
+1. Download and install [Python](https://www.python.org/downloads/) 🐍
 
-2. Запускаем батник в папке с скриптом "data\pip instal.bat", батник установит недостающие питонские библиотеки
+2. Run the batch file in the folder with the script "data \ pip instal.bat", the batch file will install the missing Python libraries
 
-3. Пылесосим пабчик в поисках интересных мелодий в формате .mid по следующим ссылкам 
+3. We are vacuuming the pub in search of interesting melodies in the .mid format using the following links 
 - [Midistock](https://midistock.ru/) (топчик но не работает поиск по сайту)
 - [Onlinesequencer](https://onlinesequencer.net/sequences) (норм поиск, но плохое качество)
 - [Bitmidi](https://bitmidi.com/) (не пользовался, хз)
 
-4. Понравившиеся мелодии закидываем в папку со скриптом где расположен файл "Genshi AHK Flex.ahk", позже файлы сами распределятся
+4. We drop the tunes we like into the folder with the script where the file "Genshi AHK Flex.ahk" is located, later the files will be distributed by themselves
 
-5. Запускаем "Genshi AHK Flex.ahk", открываем GUI вкладка настройки
+5. Launch "Genshi AHK Flex.ahk", open the GUI settings tab
 
-6. Удаляем предыдущие мелодии кнопка "Clear", Подгружаем новые мелодии кнопка "Parse", Запускаем питонский скрипт кнопка "Run"
+6. Delete the previous melodies, the "Clear" button, Load new melodies, the "Parse" button, Run the Python script, the "Run" button
 
-7. Горячие клавиши Питонского скрипта: 
+7. Hotkeys of the Python script:
 
-- Tab + ~(тильт или Ё) - Обновить список мелодий
+- Tab + ~ (tilt or Ё) - Update the list of melodies
 
-- Tab + 1 2 3 4 5 6 7 8 9 0 - Воспроизвести мелодию на лире ветров
+- Tab + 1 2 3 4 5 6 7 8 9 0 - Play a melody on the lyre of the winds
 
-- Tab + Space - Остановить воспроизведение
+- Tab + Space - Stop playback
 
 🌈 __ReShade:__ 🌈
 
-В решейде используется метод подмены файлов, скрипт перезаписывает решейд каждые 0.5 сек и через 15 сек переименовывает его, тупа обход в 4 строчки и инжекторы не нужны.
+The reshade uses the file substitution method, the script rewrites the reshade every 0.5 seconds and renames it after 15 seconds, a 4-line bypass is stupid and no injectors are needed.
 
-Очевидно эти манипуляции не безопасны и могут привести к блокировке.
-1. Открываем GUI и выбираем вкладку ReShade
-2. Нажимаем кнопку "Instal" и файлы из папки со скриптом скопируются в папку с игрой, путь к папке с игрой указан в "Settings"
-3. Нажимаем кнопку "Run" и в течении 15 сек нужно запустить игру
-- Home - Открыть ReShade меню
-- Insert - Включить/отключить ReShade
+Obviously, these manipulations are not safe and can lead to blocking.
+1. Open the GUI and select the ReShade tab
+2. Press the "Instal" button and the files from the script folder will be copied to the game folder, the path to the game folder is specified in the "Settings"
+3. Press the "Run" button and within 15 seconds you need to start the game
+- Home - Open ReShade menu
+- Insert - Enable / Disable ReShade
 
-🐠 __Рыбалка:__ 🎯
+🐠 __Fishing:__ 🎯
 
-Как пользоваться:
+How to use:
 
-Нажимаем 2 раза "X", закидываем удочку достаем рыбу и скрипт сам играет в эту коричневую мини игру с полосками. Как нарыбачились то нажимаем 1 раз "X" и авторыбалка остановится.
+Press "X" 2 times, throw the fishing rod, get the fish and the script itself plays this brown mini-game with stripes. Once we have fished, we press "X" 1 time and the car fishing will stop.
 
-П.с. Тестировал на 1080p и 1440p мониторах на ультрах и минималках, + - норм робит... На данный момент отколиброван на слабую - среднюю рыбу, в "genConfig.ini" есть задержка "OptimizationFis=1" для максимальной скорости можно поставить "0" но сильно душит проц(3%) или поставить "50" но медленнее будет работать.
+P.S. Tested on 1080p and 1440p monitors at ultras and minimums, + - robs norms ... Currently calibrated for weak - medium fish, in "genConfig.ini" there is a delay "OptimizationFis = 1" for maximum speed you can set "0" but strongly strangles percent (3%) or put "50" but will work slower.
 
-:musical_keyboard:__Горячие клавиши:__:musical_keyboard:
+:musical_keyboard:__Hotkeys:__:musical_keyboard:
 ```
 AHK
-F1 - Карта
-F2 - Оверлей
-F3 - Автоходьба
-F - Фастлут
-Z - Скип диалогов
-X - Авторыбалка (дабл клик вкл, сингл клик выкл)
-N - Плавание
-Space - Банихоп
-Left - Пролистать оверлей
-Right - Пролистать оверлей
-End - Завершить работу скрипта
-Page Up - *Приостановить-Возобновить работу скрипта
+F1 - Map
+F2 - Overlay
+F3 - Auto Walk
+F - Fastloot
+Z - Dialogue skip
+X - Auto fishing (double click on, single click off)
+N - Swimming
+Space - Banihop
+Left - Scroll overlay
+Right - Scroll overlay
+End - End the script
+Page Up - * Suspend-Resume the script
 V - Macro Key
-Numpad 0 - Включить/отключить банихоп
-Numpad 1 - Стрельба на Amber по легиту но нужно быть в движении на +W
-Numpad 2 - Стрельба на Fischl по легиту но нужно быть в движении на +W
-Numpad 3 - Xiangling DragonStrike ?
-Numpad 4 - Fischl и Amber рейдж +W
+Numpad 0 - Enable / Disable Banihop
+Numpad 1 - Shoot Amber on Legit but need to be in motion + W
+Numpad 2 - Shooting Fischl on Legit but you need to be in motion + W
+Numpad 3 - Xiangling DragonStrike?
+Numpad 4 - Fischl and Amber Rage + W
 Numpad 5 - Venti Ganyu Yoimiya MachineGun
 Numpad 6 - Klee Сombo
-Numpad 7 - Diluc+Beidou DragonStrike
+Numpad 7 - Diluc + Beidou DragonStrike
 Numpad 8 - Noelle DragonStrike
 Numpad 9 - Eula DragonStrike
 Numpad + - Klee
 
 Python
-Tab + ~(тильт или Ё) - Обновить список мелодий
-Tab + 1 2 3 4 5 6 7 8 9 0 - Воспроизвести мелодию на лире ветров
-Tab + Space - Остановить воспроизведение
+Tab + ~ (tilt or Ё) - Refresh the list of melodies
+Tab + 1 2 3 4 5 6 7 8 9 0 - Play a melody on the lyre of the winds
+Tab + Space - Stop playback
 
 ReShade
-Home - Открыть ReShade меню
-Insert - Включить/отключить ReShade
+Home - Open ReShade menu
+Insert - Enable / Disable ReShade
 
 Windows Shortcut
-CTRL-ALT-Numpad0 - Запустить ярлык GenshAHK.lnk
+CTRL-ALT-Numpad0 - Launch GenshAHK.lnk shortcut
 ```
 
 
@@ -238,7 +238,7 @@ CTRL-ALT-Numpad0 - Запустить ярлык GenshAHK.lnk
 ==Конец списка==
 
 </details>
-🙏 Использование скриптов может привести к блокировке учетной записи, использовать на свой страх и риск.
+🙏 The use of scripts may lead to account blocking, use at your own peril and risk.
 
 🙈 Завтра VAC 🙉
 
