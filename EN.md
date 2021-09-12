@@ -4,7 +4,7 @@ AHK script for Genshin Impact
 
 ![hippo](https://media.giphy.com/media/xArjRR54nHdxJn8EG8/giphy.gif)
 
-__What is functional: __
+__What is functional:__
 
 - Fishing
 - Bind to an interactive map
