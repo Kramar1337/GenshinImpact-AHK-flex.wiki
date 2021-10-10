@@ -129,3 +129,18 @@ __Импорт настроек__
 
 __Выбор режима ввода__
 </details>
+
+<details>
+<summary>Вкладка Registry</summary>
+
+</details>
+
+<details>
+<summary>Вкладка ReShade</summary>
+
+</details>
+
+<details>
+<summary>Вкладка Links</summary>
+
+</details>
