@@ -88,6 +88,7 @@ Numpad + - Klee
 
 <details>
 <summary>Вкладка Settings</summary>
+
 __Путь к папке с игрой нужен для:__
 
  - Отключения-включения катсцен
