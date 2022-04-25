@@ -45,8 +45,22 @@ __F - Фаст лут__
 
 __Z - Скип диалогов__
 
-Зажимаем кнопку "Z": скрипт спамит клик мыши в область экрана где расположен отрицательный ответ NPC
+Зажимаем кнопку "Z": скрипт спамит клик мыши в область экрана где расположен отрицательный ответ NPC.
 
+Галочка "Lock" меняет режим работы:
+
+Первое нажатие "Z - Скип диалогов" скрипт скипает диалоги пока диалоги не закончатся, рекомендуется включить "FIX Macro + chat" в настройках.
+
+Повторное нажатие "Z - Скип диалогов" приостановит выполнение.
+
+```
+Петля также приостановится если:
+
+Нажать "Esc"
+Нажать "Z - Скип диалогов"
+Свернуть игру
+Если включен "FIX Macro + chat", петля сама остановится в нужный момент
+```
 
 __X - Рыбалка__
 
@@ -71,14 +85,14 @@ __V - MacroKey__
 Numpad 1 - AutoAttack
 Numpad 2 - Ningguang
 Numpad 3 - Yoimiya N1RR стоять на месте(38 стрел)
-Numpad 4 - Ganyu Venti Yoimiya Amber Fischl Aloy Tartaglia *Diona *Sara
-Numpad 5 - MachineGun: Ganyu Venti Yoimiya
+Numpad 4 - Ganyu Venti Yoimiya Gorou Amber Fischl Aloy Tartaglia *Diona *Sara
+Numpad 5 - MachineGun: Ganyu Venti Yoimiya Gorou
 Numpad 6 - Legit лучники если кикает с сервера
 Numpad 7 - Diluc DragonStrike(Ручной)
 Numpad 8 - Hu Tao N2CJ (slow)
 Numpad 9 - Hu Tao H1CJ
 NumpadAdd - Expeditions
-NumpadSub - Kaeya seafarer
+NumpadSub - Kaeya seafarer (дабл клик вкл, сингл клик выкл)
 Alt + Numpad 0 - Hu Tao N2CJ (fast)
 Alt + Numpad 1 - Klee N1CJ
 Alt + Numpad 2 - Klee N2H1
@@ -89,7 +103,7 @@ Alt + Numpad 6 - Xiao N1SpamPlunge
 Alt + Numpad 7 - Ganyu Hold (Test 1)
 Alt + Numpad 8 - Ganyu Hold (Test 2)
 Alt + Numpad 9 - Swimming (дабл клик вкл, сингл клик выкл)
-Alt + NumpadAdd - Mona infinite swimming (дабл клик вкл, сингл клик выкл)
+Alt + NumpadAdd - Mona-Ayaka infinite swimming (дабл клик вкл, сингл клик выкл)
 Alt + NumpadSub - Auto coсking (дабл клик вкл, сингл клик выкл)
 ```
 </details>
@@ -142,9 +156,13 @@ __Лира ветров__
 
 4. Запускаем "Genshi AHK Flex.ahk", открываем вкладку "Settings"
 
-5. "Exp" - Открыть папку с мелодиями. "Clear" - Удалить все мелодии. "Parse" - Сформировать плейлист для питонского скрипта. "Run" - Запуск питонского скрипта
+"Exp" - Открыть папку с мелодиями. 
 
-6. Горячие клавиши Питонского скрипта: 
+"Parse" - Сформировать плейлист для питонского скрипта. 
+
+"Run" - Запуск питонского скрипта
+
+5. Горячие клавиши Питонского скрипта: 
 
 ```
 - Tab + ~(тильт или Ё) - Обновить список мелодий
