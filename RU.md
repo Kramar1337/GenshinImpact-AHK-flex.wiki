@@ -91,7 +91,7 @@ Numpad 6 - Legit лучники если кикает с сервера
 Numpad 7 - Diluc DragonStrike(Ручной)
 Numpad 8 - Hu Tao N2CJ (slow)
 Numpad 9 - Hu Tao H1CJ
-NumpadAdd - Expeditions
+NumpadAdd - Expeditions, настроить "data\genConfig.ini" параметр "ExManualMode=1" и ниже
 NumpadSub - Kaeya seafarer (дабл клик вкл, сингл клик выкл)
 Alt + Numpad 0 - Hu Tao N2CJ (fast)
 Alt + Numpad 1 - Klee N1CJ
