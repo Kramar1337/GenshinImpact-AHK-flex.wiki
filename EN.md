@@ -1,5 +1,4 @@
 # Genshi AHK Flex
-
 Detailed description of each script function
 
 The settings are applied after clicking "Save"
@@ -230,16 +229,15 @@ Clear the slot "Del" button
 The "Clean Registry" button clears the registry as if the game is starting for the first time.
 
 The "Open RegEdit" button automatically opens the registry in the right place "HKEY_CURRENT_USER\Software\miHoYo\Genshin Impact", if we mess up, then we clean the registry and no longer use this function.
-
 </details>
 
 <details>
 <summary>ReShade tab</summary>
 
-A meaningless function that I rarely use bypasses checking the game files and slips the game dxgi.dll (ReShade).
+A meaningless function that I rarely use bypasses checking the game files and slips the game dxgi.dll (ReShade). 
 
 Normal mode:
-
+  
 1. Open the GUI and select the "ReShade" tab
 2. Click the "Install" button and the files from the script folder are copied to the game folder, the path to the game folder is specified in "Settings"
 3. Launch the game
@@ -255,7 +253,7 @@ How to use substitution:
 
 Nvidia Freestyle
 
-- Instal - Installation of special filters that expand the capabilities of Nvidia Freestyle
+- - Install - Install special filters that expand the capabilities of Nvidia Freestyle
 </details>
 
 <details>
@@ -263,8 +261,8 @@ Nvidia Freestyle
 
 Clickable links to useful resources
 
-- Miscellaneous
-- Maps
-- Creamers
+ - Miscellaneous
+ - Maps
+ - Creamers
 </details>
 ================================
