@@ -1,6 +1,5 @@
 # Genshi AHK Flex
 
-# Genshi AHK Flex
 Detailed description of each script function
 
 The settings are applied after clicking "Save"
