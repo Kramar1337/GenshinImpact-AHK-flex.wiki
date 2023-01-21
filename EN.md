@@ -253,7 +253,7 @@ How to use substitution:
 
 Nvidia Freestyle
 
-- - Install - Install special filters that expand the capabilities of Nvidia Freestyle
+- Install - Install special filters that expand the capabilities of Nvidia Freestyle
 </details>
 
 <details>
