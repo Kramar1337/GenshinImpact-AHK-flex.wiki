@@ -105,7 +105,7 @@ Alt + Numpad 8 - Hu Tao (Test)
 Alt + Numpad 9 - Swimming (double click on, single click off)
 Alt + NumpadAdd - Mona-Ayaka infinite swimming (double click on, single click off)
 Alt + NumpadSub - Auto skip (double click on, single click off)
-``
+```
 </details>
 
 <details>
