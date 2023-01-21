@@ -55,12 +55,12 @@ The first press of the "Z - Skip dialogs" script skips dialogs until the dialogs
 Pressing "Z - Skip Dialogs" again will pause the execution.
 
 The loop will also pause if:
-``
+```
 Press "Esc"
 Press "Z - Skip dialogs"
 To collapse the game
 If "FIX Macro + chat" is enabled, the loop will stop itself at the right moment
-``
+```
 
 __X - Fishing__
 
@@ -119,18 +119,18 @@ __Path to the game folder is needed for:__
 
 If the script is outdated or does not work correctly or the game files are in a non-standard place, then uncheck the box, click "..." and select the path manually
 
-__checkboxes (Checkboxes)__
+__Checkboxes (Checkboxes)__
 
 - RU language GUI - Switch GUI to Russian
 - Tooltip MacroKey - By pressing the "Numpad" buttons, the script prompts which macro is selected (Fishing is always enabled)
 - GUI at startup - When you run the script, display the GUI, if off, the script will immediately hide in the tray at startup
 - RCS WinAPI Bow - To control recoil when archery with a macro(Numpad 4 and Numpad 5), works only(!) on WinAPI and Interception mode, for calibration in "data\genConfig.ini" parameter:
-``
+```
 "FishMouseMoveX=43"
 "VentiMouseMoveX=61"
 "InterceptionFishMouseMoveX=43"
 "InterceptionVentiMouseMoveX=61"
-``
+```
 - AHK Max Speed - Maximum performance
 - FIX Macro + chat - Part of the script functionality will not work while open: in-game chat, map or dialogue with NPC.
 - Run as Administrator - The script requests admin rights before launching, half of the functionality does not work without admin rights
