@@ -147,7 +147,7 @@ __Map Selection__
 
 __Lira winds__
 
-1. Download and install [Python](https://www.python.org/downloads /) 🐍
+1. Download and install [Python](https://www.python.org/downloads) 🐍
 
 2. Run the batnik on behalf of the administrator in the folder with the script "data\pip instal.bat", the batnik will install the missing python libraries
 
@@ -183,14 +183,14 @@ __Update__
 <details>
 <summary>Security tab</summary>
 
-__selection of the input mode__
+__Selection of the input mode__
 + SendInput is the standard mode on which 99% of all scripts in the pub work.
 + WinAPI is the best mode, works perfectly for everyone, knows how to control the recoil when archery with a macro.
 There is a problem:
 If the anti-cheat genshin is ever lifted from his knees, then there is a risk of losing his account. WinAPI is also (DllCall"mouse_event") burning EAC(APEX), BattlEye(PUBG), VANGUARD(Valorant) and God knows what else. If mihuye buy protection from these people, then there will be trouble. For the last year, mihuya has been pouring money into marketing, they won't get their hands on the game soon. But I'm paranoid about this, there is 1 more input mode.
 + Interception - The old driver lying around in the pub since 2012, works everywhere except VANGUARD (not exactly) and some self-written anti-cheats.
 
-__ How to use Interception?__
+__How to use Interception?__
 
 1. Install the driver: "Security" => "Interception driver (AHI)" => "Install" (If the installer closes itself, then do not move the mouse during startup!)
 2. Restart the computer
@@ -199,7 +199,7 @@ __ How to use Interception?__
 
 If everything is not done correctly, the script will give an error and reset the input mode. The last 2 modes are for macro archers, or rather for recoil control. If the bows are not interested, we use the first mode.
 
-__checkboxes (Checkboxes)__
+__Checkboxes (Checkboxes)__
 
 Meaningless functionality with a foundation for the future.
 - Name changer - Changes the script name every time it is run
