@@ -138,7 +138,7 @@ __Checkboxes (Checkboxes)__
 - Lock Skip NPS - Dialog skip operation mode
 - Fast pick 1-2-3-4 - Spam buttons 1-2-3-4
 
-__ Map Selection__
+__Map Selection__
 
 + 1 - Official card from Mihuye
 + 2 - The very first card that everyone uses
@@ -152,9 +152,9 @@ __Lira winds__
 2. Run the batnik on behalf of the administrator in the folder with the script "data\pip instal.bat", the batnik will install the missing python libraries
 
 3. We vacuum the pub in search of interesting melodies in the format.mid on the following links
-- [Midistock](https://midistock.ru /) (topchik but the site search does not work)
-- [Onlinesequencer](https://onlinesequencer.net/sequences ) (normal search, but poor quality)
-- [Bitmidi](https://bitmidi.com /) (not used, xs)
+- [Midistock](https://midistock.ru) (topchik but the site search does not work)
+- [Onlinesequencer](https://onlinesequencer.net/sequences) (normal search, but poor quality)
+- [Bitmidi](https://bitmidi.com) (not used, xs)
 
 4. Launch "Genshi AHK Flex.ahk", open the "Settings" tab
 
