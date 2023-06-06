@@ -88,18 +88,18 @@ Numpad 3 - Yoimiya N1RR стоять на месте(38 стрел)
 Numpad 4 - Ganyu Venti Yoimiya Gorou Amber Fischl Aloy Tartaglia *Diona *Sara
 Numpad 5 - MachineGun: Ganyu Venti Yoimiya Gorou
 Numpad 6 - Legit лучники если кикает с сервера
-Numpad 7 - Diluc DragonStrike(Ручной)
+Numpad 7 - Tighnari 3 hit
 Numpad 8 - Hu Tao N2CJ (slow)
 Numpad 9 - Hu Tao H1CJ
-NumpadAdd - Expeditions, настроить "data\genConfig.ini" параметр "ExManualMode=1" и ниже
-NumpadSub - Kaeya seafarer (дабл клик вкл, сингл клик выкл)
+NumpadAdd - Expeditions
+NumpadSub - Kaeya seafarer
 Alt + Numpad 0 - Hu Tao N2CJ (fast)
 Alt + Numpad 1 - Klee N1CJ
 Alt + Numpad 2 - Klee N2H1
 Alt + Numpad 3 - Klee AutoAttack(Удерживать WASD + Macro Key)
-Alt + Numpad 4 - Xiao N1H1Plunge
-Alt + Numpad 5 - Xiao SpamPlunge
-Alt + Numpad 6 - Xiao N1SpamPlunge
+Alt + Numpad 4 - Other macros (genConfig.ini)
+Alt + Numpad 5 - Xiao SpamPlunge(13 прыжков)
+Alt + Numpad 6 - Xiao N1SpamPlunge(11 прыжков)
 Alt + Numpad 7 - Ganyu Hold
 Alt + Numpad 8 - Hu Tao (Test)
 Alt + Numpad 9 - Swimming (дабл клик вкл, сингл клик выкл)
@@ -107,6 +107,10 @@ Alt + NumpadAdd - Mona-Ayaka infinite swimming (дабл клик вкл, син
 Alt + NumpadSub - Auto coсking (дабл клик вкл, сингл клик выкл)
 ```
 </details>
+
+__Other macros (genConfig.ini)__
+
+Удаленные макросы, выбор "Alt + Numpad4". Открыть конфигурационный файл "genConfig.ini" и настроить параметр "OldMacroBackVar". Переключить макрос: стрелки Up - Down. Переключатель работает если "OldMacroBackVar > 0"
 
 <details>
 <summary>Вкладка Settings</summary>
@@ -185,7 +189,7 @@ __Update__
 
 __Выбор режима ввода__
  + SendInput - Стандартный режим на котором работают 99% всех скриптов в пабчике.
- + WinApi - Самый лучший режим, работает идеально у всех, умеет контролировать отдачу при стрельбе из лука с макросом. 
+ + WinApi - Умеет контролировать отдачу при стрельбе из лука с макросом. 
 Есть проблема: 
 Если античит геншина когда-нибудь поднимут с колен то есть риск потерять аккаунт. WinApi он же (DllCall"mouse_event") палится EAC(APEX), BattlEye(PUBG), VANGUARD(Valorant) и бог знает чем еще. Если михуе закупятся у этих челов защитой то будет беда. Последний год михуе вливают деньги в маркетинг, до игры у них руки не скоро дойдут. Но я параноик по этому предусмотрен еще 1 режим ввода.
  + Interception - Старый драйвер валяющийся в пабчике с 2012 года, работает везде кроме VANGUARD(не точно) и некоторых самописных античитов.
@@ -238,10 +242,13 @@ __Чекбоксы(Галочки)__
 Бессмысленная функция которой я редко пользуюсь, обходит проверку файлов игры и подсовывает игре dxgi.dll(ReShade). 
 
 Обычный режим:
-  
-1. Открываем GUI и выбираем вкладку "ReShade"
-2. Нажимаем кнопку "Instal" и файлы из папки со скриптом скопируются в папку с игрой, путь к папке с игрой указан в "Settings"
-3. Запустить игру
+
+1. Проверяем путь установки игры, вкладка "Настройки", если путь не правильный то снять галочку "Автопуть" и указать вручную
+2. Открываем трей меню (это там где живут часы) и нажимаем "Создать ярлык игры"
+3. Открываем вкладку "ReShade"
+4. Нажимаем кнопку "Instal" и файлы из папки со скриптом скопируются в папку с игрой
+5. Запустить игру с ярлыка на рабочем столе (по сути это ярлык к игре с параметром "-popupwindow")
+
 - Home - Открыть ReShade меню
 - Insert - Включить/отключить ReShade
 
