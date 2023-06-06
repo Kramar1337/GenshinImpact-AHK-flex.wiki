@@ -1,4 +1,7 @@
 # Genshi AHK Flex
+
+Translate.google 👌
+
 Detailed description of each script function
 
 Settings are applied after clicking "Save"
