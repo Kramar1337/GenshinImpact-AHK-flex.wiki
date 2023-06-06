@@ -109,7 +109,12 @@ Alt + Numpad 9 - Swimming (double click on, single click off)
 Alt + NumpadAdd - Mona-Ayaka infinite swimming (double click on, single click off)
 Alt + NumpadSub - Auto cocking (double click on, single click off)
 ```
-__Other macros (genConfig.ini)__
+__NumpadAdd - Expeditions__
+
+Autocollection of expeditions. Configure the file "genConfig.ini", parameters "ExManualMode=1" and specify the camps. The order in the game is from left to right.
+
+__Alt + Numpad 4 - Other macros (genConfig.ini)__
+
 Removed macros, selection "Alt + Numpad4". Open the "genConfig.ini" configuration file and set the "OldMacroBackVar" parameter. Toggle macro: Up - Down arrows. The switch works if "OldMacroBackVar > 0"
 ```
 0 - Off
