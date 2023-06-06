@@ -109,7 +109,30 @@ Alt + NumpadSub - Auto coсking (дабл клик вкл, сингл клик �
 __Other macros (genConfig.ini)__
 
 Удаленные макросы, выбор "Alt + Numpad4". Открыть конфигурационный файл "genConfig.ini" и настроить параметр "OldMacroBackVar". Переключить макрос: стрелки Up - Down. Переключатель работает если "OldMacroBackVar > 0"
-
+```
+0 - Off
+1 - Ведьмачье чутье(Первый клик - вкл, повторный клик - выкл)
+2 - Клии комбо
+3 - Стрельба на Amber по легиту но нужно быть в движении на +W
+4 - Стрельба на Fischl по легиту но нужно быть в движении на +W
+5 - BeidouDragonStrikeNoPlunge
+6 - BeidouDragonStrikePlunge
+7 - ChongyunDragonStrikeNoPlunge
+8 - ChongyunDragonStrikePlunge
+9 - EulaDragonStrikeNoPlunge
+10 - EulaDragonStrikePlunge
+11 - NoelleDragonStrikeNoPlunge
+12 - NoelleDragonStrikePlunge
+13 - RazorDragonStrikeNoPlunge
+14 - RazorDragonStrikePlunge
+15 - XinyanDragonStrikeNoPlunge
+16 - XinyanDragonStrikePlunge
+17 - XianglingDragonStrike
+18 - Raiden Q DragonStrike
+19 - HuTao E DragonStrike
+20 - Diluc DragonStrike
+21 - Ganyu more
+```
 </details>
 <details>
 <summary>Вкладка Settings</summary>
