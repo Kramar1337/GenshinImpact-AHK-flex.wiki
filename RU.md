@@ -106,7 +106,12 @@ Alt + Numpad 9 - Swimming (дабл клик вкл, сингл клик вык�
 Alt + NumpadAdd - Mona-Ayaka infinite swimming (дабл клик вкл, сингл клик выкл)
 Alt + NumpadSub - Auto coсking (дабл клик вкл, сингл клик выкл)
 ```
-__Other macros (genConfig.ini)__
+
+__NumpadAdd - Expeditions__
+
+Автосбор экспедиций. Настроить файл "genConfig.ini", параметры "ExManualMode=1" и указать кемпы. Порядок в игре слева-направо.
+
+__Alt + Numpad 4 - Other macros (genConfig.ini)__
 
 Удаленные макросы, выбор "Alt + Numpad4". Открыть конфигурационный файл "genConfig.ini" и настроить параметр "OldMacroBackVar". Переключить макрос: стрелки Up - Down. Переключатель работает если "OldMacroBackVar > 0"
 ```
