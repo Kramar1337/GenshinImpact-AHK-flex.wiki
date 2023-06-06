@@ -106,12 +106,11 @@ Alt + Numpad 9 - Swimming (дабл клик вкл, сингл клик вык�
 Alt + NumpadAdd - Mona-Ayaka infinite swimming (дабл клик вкл, сингл клик выкл)
 Alt + NumpadSub - Auto coсking (дабл клик вкл, сингл клик выкл)
 ```
-</details>
-
 __Other macros (genConfig.ini)__
 
 Удаленные макросы, выбор "Alt + Numpad4". Открыть конфигурационный файл "genConfig.ini" и настроить параметр "OldMacroBackVar". Переключить макрос: стрелки Up - Down. Переключатель работает если "OldMacroBackVar > 0"
 
+</details>
 <details>
 <summary>Вкладка Settings</summary>
 
