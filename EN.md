@@ -185,7 +185,7 @@ __Lyra of the Winds__
 2. Run the batch file as administrator in the folder with the "data\pip instal.bat" script, the batch file will install the missing python libraries
 
 3. Vacuum the pub in search of interesting melodies in .mid format using the following links
-- [Midistock](https://midistock.ru/) (but the site search does not work)
+- [Midifind](https://midifind.com/)
 - [Onlinesequencer](https://onlinesequencer.net/sequences) (normal search, but poor quality)
 - [Bitmidi](https://bitmidi.com/) (didn't use, xs)
 
